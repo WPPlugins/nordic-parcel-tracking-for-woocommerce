@@ -1,0 +1,214 @@
+# Copyright (C) 2026 Nordic Parcel Tracking contributors
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-24T19:46:07+00:00\n"
+"Project-Id-Version: Nordic Parcel Tracking for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nordic-parcel-tracking-for-woocommerce\n"
+"X-Domain: nordic-parcel-tracking-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: nordic-parcel-tracking.php:3
+msgid "Nordic Parcel Tracking for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: nordic-parcel-tracking.php:4
+msgid "Carrier-aware parcel tracking for Nordic WooCommerce shops: PostNord, Bring, DHL, Budbee, Instabox and more."
+msgstr ""
+
+#. Author of the plugin
+#: nordic-parcel-tracking.php:9
+msgid "Nordic Parcel Tracking contributors"
+msgstr ""
+
+#: src/Admin/OrderMetabox.php:60
+msgid "Parcel tracking"
+msgstr ""
+
+#: src/Admin/OrderMetabox.php:100
+#: src/Frontend/Renderer.php:120
+msgid "Tracking number"
+msgstr ""
+
+#: src/Admin/OrderMetabox.php:103
+msgid "Add tracking number"
+msgstr ""
+
+#: src/Admin/OrderMetabox.php:108
+msgid "Carrier"
+msgstr ""
+
+#: src/Admin/OrderMetabox.php:114
+#, php-format
+msgid "Detect automatically (%s)"
+msgstr ""
+
+#: src/Admin/OrderMetabox.php:115
+msgid "Detect automatically"
+msgstr ""
+
+#. translators: %s: carrier name, e.g. "DHL Express".
+#: src/Admin/OrderMetabox.php:122
+#, php-format
+msgid "Suggested: %s – please confirm"
+msgstr ""
+
+#. translators: %s: carrier name, e.g. "DHL Express".
+#: src/Admin/OrderMetabox.php:141
+#, php-format
+msgid "Suggested carrier: %s – please confirm before customers can see it"
+msgstr ""
+
+#: src/Admin/OrderMetabox.php:149
+msgid "Remove"
+msgstr ""
+
+#: src/Admin/OrderMetabox.php:158
+msgid "From Advanced Shipment Tracking (read-only):"
+msgstr ""
+
+#: src/Admin/OrderMetabox.php:164
+msgid "Saved together with the order. Leave the carrier on \"Detect automatically\" unless the detected carrier is wrong or unknown."
+msgstr ""
+
+#: src/Admin/OrderMetabox.php:232
+msgid "unknown carrier"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:25
+msgid "Nordic Parcel Tracking"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:37
+msgid "Customer emails"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:42
+msgid "Show tracking in"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:43
+msgid "Customer emails that include the tracking block."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:56
+msgid "Live status from PostNord (optional)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:58
+msgid "When enabled, the tracking number of PostNord parcels and your API key are sent to PostNord (api2.postnord.com) when a customer views tracking, to show a short status such as \"Ready for pickup\". Results are cached for 30 minutes. Off by default."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:62
+msgid "Enable live status"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:63
+msgid "Allow requests to the PostNord API"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:69
+msgid "PostNord API key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:70
+msgid "Create a key at developer.postnord.com."
+msgstr ""
+
+#: src/Frontend/Renderer.php:129
+msgid "Track your parcel"
+msgid_plural "Track your parcels"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Frontend/TrackShortcode.php:53
+msgid "Too many attempts. Please wait a few minutes and try again."
+msgstr ""
+
+#: src/Frontend/TrackShortcode.php:59
+msgid "Your session has expired. Please reload the page and try again."
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Frontend/TrackShortcode.php:75
+#, php-format
+msgid "Order %s"
+msgstr ""
+
+#: src/Frontend/TrackShortcode.php:77
+msgid "Your order has no tracking number yet. You will receive an email when it ships."
+msgstr ""
+
+#: src/Frontend/TrackShortcode.php:87
+msgid "We could not find an order matching those details. Please check the order number and email address."
+msgstr ""
+
+#: src/Frontend/TrackShortcode.php:138
+msgid "Order number"
+msgstr ""
+
+#: src/Frontend/TrackShortcode.php:140
+msgid "Billing email"
+msgstr ""
+
+#: src/Frontend/TrackShortcode.php:142
+msgid "Track order"
+msgstr ""
+
+#. translators: 1: service point name, 2: last day to collect the parcel.
+#: src/PostNord/LiveStatus.php:75
+#, php-format
+msgid "Ready for pickup at %1$s, collect by %2$s"
+msgstr ""
+
+#. translators: %s: service point name.
+#: src/PostNord/LiveStatus.php:79
+#, php-format
+msgid "Ready for pickup at %s"
+msgstr ""
+
+#. translators: %s: last day to collect the parcel.
+#: src/PostNord/LiveStatus.php:83
+#, php-format
+msgid "Ready for pickup, collect by %s"
+msgstr ""
+
+#: src/PostNord/LiveStatus.php:85
+msgid "Ready for pickup"
+msgstr ""
+
+#: src/PostNord/LiveStatus.php:88
+msgid "The sender has registered the parcel"
+msgstr ""
+
+#: src/PostNord/LiveStatus.php:89
+msgid "On its way"
+msgstr ""
+
+#: src/PostNord/LiveStatus.php:90
+msgid "Delayed"
+msgstr ""
+
+#: src/PostNord/LiveStatus.php:91
+msgid "Delivered"
+msgstr ""
+
+#: src/PostNord/LiveStatus.php:92
+msgid "Delivery could not be completed"
+msgstr ""
+
+#: src/PostNord/LiveStatus.php:93
+msgid "Returned to the sender"
+msgstr ""
+
+#: src/PostNord/LiveStatus.php:94
+msgid "Stopped – please contact the shop"
+msgstr ""
